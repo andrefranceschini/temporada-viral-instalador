@@ -6,7 +6,7 @@ repositório:
 > Instale a Temporada Viral seguindo https://raw.githubusercontent.com/andrefranceschini/temporada-viral-instalador/main/INSTALAR.md
 > A senha é: (a senha da área de membros)
 
-Versão do arquivo protegido: v2.26 (01/12/2026).
+Versão do arquivo protegido: v2.27 (01/12/2026).
 
 ## Passos
 
